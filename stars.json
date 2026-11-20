@@ -1,15 +1,9 @@
 [
   {
     "full_name": "trycua/cua",
-    "stargazers_count": 32473,
-    "open_issues_count": 1501,
-    "forks_count": 2445
-  },
-  {
-    "full_name": "microsoft/agent-framework",
-    "stargazers_count": 14720,
-    "open_issues_count": 941,
-    "forks_count": 2639
+    "stargazers_count": 32697,
+    "open_issues_count": 1575,
+    "forks_count": 2468
   },
   {
     "full_name": "rlancemartin/llmstxt_architect",
@@ -19,15 +13,15 @@
   },
   {
     "full_name": "promptise-com/Foundry",
-    "stargazers_count": 897,
+    "stargazers_count": 896,
     "open_issues_count": 3,
     "forks_count": 136
   },
   {
     "full_name": "google-gemini/gemini-cli",
-    "stargazers_count": 108890,
-    "open_issues_count": 735,
-    "forks_count": 14956
+    "stargazers_count": 108947,
+    "open_issues_count": 729,
+    "forks_count": 14965
   },
   {
     "full_name": "AllAboutAI-YT/pi-terminal",
@@ -37,15 +31,15 @@
   },
   {
     "full_name": "mastra-ai/mastra",
-    "stargazers_count": 29561,
-    "open_issues_count": 829,
-    "forks_count": 3106
+    "stargazers_count": 29685,
+    "open_issues_count": 879,
+    "forks_count": 3124
   },
   {
     "full_name": "Eigenwise/atomic-agents",
-    "stargazers_count": 6337,
-    "open_issues_count": 115,
-    "forks_count": 565
+    "stargazers_count": 6342,
+    "open_issues_count": 19,
+    "forks_count": 566
   },
   {
     "full_name": "mufasadb/ai-lego-bricks",
@@ -55,43 +49,43 @@
   },
   {
     "full_name": "cline/cline",
-    "stargazers_count": 71704,
-    "open_issues_count": 1787,
-    "forks_count": 7936
+    "stargazers_count": 71786,
+    "open_issues_count": 1805,
+    "forks_count": 7950
   },
   {
     "full_name": "abshkbh/arrakis",
-    "stargazers_count": 896,
+    "stargazers_count": 895,
     "open_issues_count": 9,
     "forks_count": 92
   },
   {
     "full_name": "github/github-mcp-server",
-    "stargazers_count": 34538,
-    "open_issues_count": 460,
-    "forks_count": 5364
+    "stargazers_count": 34608,
+    "open_issues_count": 447,
+    "forks_count": 5375
   },
   {
     "full_name": "huggingface/agents-course",
-    "stargazers_count": 35073,
-    "open_issues_count": 195,
-    "forks_count": 2513
+    "stargazers_count": 35215,
+    "open_issues_count": 199,
+    "forks_count": 2527
   },
   {
     "full_name": "anthropics/prompt-eng-interactive-tutorial",
-    "stargazers_count": 39483,
-    "open_issues_count": 66,
-    "forks_count": 4377
+    "stargazers_count": 39553,
+    "open_issues_count": 67,
+    "forks_count": 4393
   },
   {
     "full_name": "modelcontextprotocol/servers",
-    "stargazers_count": 92063,
-    "open_issues_count": 23,
-    "forks_count": 11971
+    "stargazers_count": 92129,
+    "open_issues_count": 11,
+    "forks_count": 11986
   },
   {
     "full_name": "facebookresearch/seamless_communication",
-    "stargazers_count": 11908,
+    "stargazers_count": 11909,
     "open_issues_count": 257,
     "forks_count": 1187
   },
@@ -111,7 +105,7 @@
     "full_name": "play-with-docker/play-with-kubernetes.github.io",
     "stargazers_count": 366,
     "open_issues_count": 42,
-    "forks_count": 205
+    "forks_count": 206
   },
   {
     "full_name": "ryanto/next-s3-upload",
@@ -121,21 +115,21 @@
   },
   {
     "full_name": "OpenHands/OpenHands",
-    "stargazers_count": 93630,
-    "open_issues_count": 1200,
-    "forks_count": 12540
+    "stargazers_count": 93880,
+    "open_issues_count": 1213,
+    "forks_count": 12568
   },
   {
     "full_name": "certimate-go/certimate",
-    "stargazers_count": 9453,
-    "open_issues_count": 54,
-    "forks_count": 925
+    "stargazers_count": 9458,
+    "open_issues_count": 55,
+    "forks_count": 928
   },
   {
     "full_name": "Nutlope/llamacoder",
     "stargazers_count": 7165,
     "open_issues_count": 9,
-    "forks_count": 1672
+    "forks_count": 1673
   },
   {
     "full_name": "Nutlope/llamatutor",
@@ -145,9 +139,9 @@
   },
   {
     "full_name": "replicate/cog",
-    "stargazers_count": 9499,
+    "stargazers_count": 9498,
     "open_issues_count": 105,
-    "forks_count": 702
+    "forks_count": 703
   },
   {
     "full_name": "martinxu9/claude-investor",
@@ -157,14 +151,14 @@
   },
   {
     "full_name": "speechbrain/speechbrain",
-    "stargazers_count": 11940,
+    "stargazers_count": 11945,
     "open_issues_count": 204,
-    "forks_count": 1763
+    "forks_count": 1764
   },
   {
     "full_name": "python-telegram-bot/python-telegram-bot",
-    "stargazers_count": 29601,
-    "open_issues_count": 41,
+    "stargazers_count": 29608,
+    "open_issues_count": 42,
     "forks_count": 6189
   },
   {
@@ -175,8 +169,14 @@
   },
   {
     "full_name": "ollama/ollama",
-    "stargazers_count": 187325,
-    "open_issues_count": 4666,
-    "forks_count": 19118
+    "stargazers_count": 187711,
+    "open_issues_count": 4696,
+    "forks_count": 19181
+  },
+  {
+    "full_name": "mshumer/gpt-prompt-engineer",
+    "stargazers_count": 9679,
+    "open_issues_count": 33,
+    "forks_count": 672
   }
 ]
